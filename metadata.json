@@ -1,0 +1,8 @@
+{
+  "name": "Web Board หอผู้ป่วยศัลยกรรมกระดูก รพ.พัทลุง",
+  "description": "ระบบกระดานสนทนา ถาม-ตอบ และข้อเสนอแนะ หอผู้ป่วยศัลยกรรมกระดูก โรงพยาบาลพัทลุง เชื่อมต่อฐานข้อมูล Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

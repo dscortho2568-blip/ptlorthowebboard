@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Sarabun", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Sarabun", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #142922;
+    background-color: #f3faf6;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(155deg, #f1faf5 0%, #f7fcf9 45%, #e4f4eb 100%);
+    background-attachment: fixed;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* SweetAlert2 harmonious pastel-green overrides */
+.swal2-popup.ortho-swal-popup {
+  font-family: var(--font-sans);
+  border-radius: 1rem;
+  border: 1px solid #d4e9de;
+  padding: 1.75rem 1.5rem;
+  color: #142922;
+  background: linear-gradient(180deg, #ffffff 0%, #f6fbf8 100%);
+  box-shadow: 0 20px 45px -15px rgba(20, 41, 34, 0.14);
+}
+
+.swal2-title.ortho-swal-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #142922;
+}
+
+.swal2-html-container.ortho-swal-html {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #3f5b51;
+}
+
+.swal2-confirm.ortho-swal-confirm {
+  border-radius: 0.625rem !important;
+  padding: 0.625rem 1.35rem !important;
+  font-weight: 600 !important;
+  font-size: 0.9rem !important;
+  box-shadow: none !important;
+}
+
+.swal2-cancel.ortho-swal-cancel {
+  border-radius: 0.625rem !important;
+  padding: 0.625rem 1.35rem !important;
+  font-weight: 500 !important;
+  font-size: 0.9rem !important;
+  box-shadow: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
